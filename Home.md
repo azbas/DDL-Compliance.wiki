@@ -17,4 +17,4 @@ generates an exception report for Approved and Exception columns
 Data Modeling team members submitting DDL scripts for Production promotion
 
 ###Primary Contact: 
-_Azam Ali (AA98743)_
+****Azam Ali (AA98743)
