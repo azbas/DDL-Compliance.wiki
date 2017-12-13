@@ -16,5 +16,5 @@ generates an exception report for Approved and Exception columns
 ### Users: 
 Data Modeling team members submitting DDL scripts for Production promotion
 
-###Primary Contact: 
+### Primary Contact: 
 ****Azam Ali (AA98743)
